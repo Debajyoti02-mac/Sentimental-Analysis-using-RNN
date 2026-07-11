@@ -1,0 +1,34 @@
+{
+  "os":  "macOS-26.5.2-arm64-arm-64bit",
+  "python":  "CPython 3.9.6",
+  "startedAt":  "2026-07-11T15:31:09.433238Z",
+  "program":  "/Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis/RNN.ipynb",
+  "codePath":  "/Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis/RNN.ipynb",
+  "codePathLocal":  "RNN.ipynb",
+  "email":  "debuhazra96@gmail.com",
+  "root":  "/Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis",
+  "host":  "Debajyotis-MacBook-Air.local",
+  "executable":  "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "cpu_count":  8,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "245107195904",
+      "used":  "214647377920"
+    }
+  },
+  "memory":  {
+    "total":  "8589934592"
+  },
+  "apple":  {
+    "name":  "Apple M2",
+    "ecpuCores":  4,
+    "pcpuCores":  4,
+    "gpuCores":  8,
+    "memoryGb":  8,
+    "swapTotalBytes":  "2147483648",
+    "ramTotalBytes":  "8589934592",
+    "macModel":  "Mac14,2"
+  },
+  "writerId":  "hbeimcf8jx7oq4b6wjjso5mk84ckv5ld"
+}

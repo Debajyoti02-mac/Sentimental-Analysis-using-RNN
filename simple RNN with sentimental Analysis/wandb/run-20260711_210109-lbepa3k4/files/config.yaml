@@ -1,0 +1,49 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            hbeimcf8jx7oq4b6wjjso5mk84ckv5ld:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 8
+                    macModel: Mac14,2
+                    memoryGb: 8
+                    name: Apple M2
+                    pcpuCores: 4
+                    ramTotalBytes: "8589934592"
+                    swapTotalBytes: "2147483648"
+                codePath: /Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis/RNN.ipynb
+                codePathLocal: RNN.ipynb
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "245107195904"
+                        used: "214647377920"
+                email: debuhazra96@gmail.com
+                executable: /Library/Developer/CommandLineTools/usr/bin/python3
+                host: Debajyotis-MacBook-Air.local
+                memory:
+                    total: "8589934592"
+                os: macOS-26.5.2-arm64-arm-64bit
+                program: /Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis/RNN.ipynb
+                python: CPython 3.9.6
+                root: /Users/debajyotihazra/Documents/GitHub08/simple RNN with sentimental Analysis
+                startedAt: "2026-07-11T15:31:09.433238Z"
+                writerId: hbeimcf8jx7oq4b6wjjso5mk84ckv5ld
+        m: []
+        python_version: 3.9.6
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+            "4": 3.9.6
+            "5": 0.26.1
+            "8":
+                - 1
+            "12": 0.26.1
+            "13": darwin-arm64
